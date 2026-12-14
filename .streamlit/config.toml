@@ -1,14 +1,15 @@
 [server]
 headless = true
-runOnSave = false
+runOnSave = true
 
 [browser]
 gatherUsageStats = false
 
 [theme]
 base = "light"
-primaryColor = "#F2B705"
+primaryColor = "#123965"
+# Keep native grid cells white. The Atlas stylesheet sets the page surround.
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#FFF7E6"
-textColor = "#061A2E"
+secondaryBackgroundColor = "#EDF3FA"
+textColor = "#071A38"
 font = "sans serif"

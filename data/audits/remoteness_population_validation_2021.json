@@ -1,0 +1,60 @@
+{
+  "census_mesh_blocks": 368285,
+  "joined_mesh_blocks": 368285,
+  "census_usual_residents_2021": 25418422.0,
+  "assigned_residents_2021": 25362930.0,
+  "unassigned_residents_2021": 55492.0,
+  "assigned_unclassified_residents_2021": 0.0,
+  "mapped_lgas": 544,
+  "service_areas": 85,
+  "validated_service_areas": 85,
+  "class_counts": {
+    "Major Cities of Australia": 36,
+    "Inner Regional Australia": 22,
+    "Outer Regional Australia": 16,
+    "Very Remote Australia": 7,
+    "Remote Australia": 4
+  },
+  "joins_preserve_population": true,
+  "overlapping_district_lgas": 0,
+  "coverage_policy": "Unknown residents remain in every area denominator. A class is withheld if unknown population could reverse the leader. Ties and no positive population are withheld.",
+  "geography_policy": "Whole LGA-2021 district approximation; Census 2021 composition is independent of the fixed 2025 ERP rate denominator.",
+  "census_confidentiality_note": "Published mesh-block counts are randomly adjusted by ABS. Their sum need not equal the separately published national Census total.",
+  "mesh_block_count_note": "There are 368,285 Australian mesh blocks. The 368,286 ABS total includes the special-purpose Outside Australia record.",
+  "generated_at_utc": "2026-11-10T03:57:39.713336+00:00",
+  "sources": [
+    {
+      "path": "data/raw/abs/asgs_remoteness_2021/mesh_block_counts_2021.xlsx",
+      "url": "https://www.abs.gov.au/census/guide-census-data/mesh-block-counts/2021/Mesh%20Block%20Counts%2C%202021.xlsx",
+      "sha256": "1ab520c2ff0e07ca88729258c30ee9f7a7133df113a81bac94812582f3b540a3",
+      "bytes": 15147466
+    },
+    {
+      "path": "data/raw/abs/asgs_remoteness_2021/MB_2021_AUST.xlsx",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/MB_2021_AUST.xlsx",
+      "sha256": "cbfe8b98ed17c3be994f5635bd5fd4cc721b6f798d14f583c41a32c6b6973884",
+      "bytes": 35322985
+    },
+    {
+      "path": "data/raw/abs/asgs_remoteness_2021/LGA_2021_AUST.xlsx",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/LGA_2021_AUST.xlsx",
+      "sha256": "a6da592da9ec042fb50c3246b3f9e20d49af1b82846a31b2e60f52808d23b37a",
+      "bytes": 20000485
+    },
+    {
+      "path": "data/raw/abs/asgs_remoteness_2021/RA_2021_AUST.xlsx",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/RA_2021_AUST.xlsx",
+      "sha256": "1e75ddd3c30abf1458627a54036f4c6e3a0704d4dd2bd4d270119fed89eb375c",
+      "bytes": 3243428
+    },
+    {
+      "path": "data/raw/ndia/service_district_to_lga_2021.csv",
+      "url": "https://dataresearch.ndis.gov.au/media/3218/download?attachment=",
+      "sha256": "30a2b43c5e73369cbdc601771dd0b81d821bc5957d50d1637c7b43b368aa388e",
+      "bytes": 23397
+    }
+  ],
+  "output_sha256": "12a402fd84aab2dfe29561921a7a1d45ce3f2ea719fc6d478525b7e6d33fd9b1",
+  "detail_sha256": "3dc76a176fb6be2b9f0e2c0426c5aaf5fdf5775d5ef9646047b88507c6aec07a",
+  "builder_sha256": "6bdaf3280067dc1875e13cc6c4d4f9878cfa5c78d268007ff4a9395a3f3ac288"
+}

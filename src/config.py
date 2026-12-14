@@ -17,7 +17,7 @@ OUTPUTS_DIR = PROJECT_ROOT / "outputs"
 
 RAW_SUBDIRS = ("ndia", "abs", "dss", "phidu", "workforce", "housing", "geography")
 
-MAIN_NDIA_SOURCE = DATA_DIR / "published" / "master_ndis_service_area_quarter_all_available_scoped.csv"
+MAIN_NDIA_SOURCE = DATA_DIR / "published" / "master_ndis_service_area_quarter.csv"
 SERVICE_TYPE_SOURCE = DATA_DIR / "published" / "master_ndis_service_area_quarter_service_type_custom.csv"
 HISTORICAL_NDIA_SOURCE = PROCESSED_DIR / "historical_ndis_service_area_quarter_2022q4_2025q2_extracted.csv"
 SERVICE_AREA_POPULATION_SOURCE = PROCESSED_DIR / "service_area_population_2025_erp.csv"
@@ -98,8 +98,8 @@ SOURCE_SPECS = [
         local_file=MAIN_NDIA_SOURCE,
         geography="NDIA Service Area",
         geography_vintage="LGA 2021 assembled service areas; source release geography",
-        reference_period="2024Q2-2026Q1",
-        notes="Existing curated publication asset reused as local source pending replacement with raw NDIA extracts.",
+        reference_period="FY2023-24 Q4 onwards; latest complete release discovered automatically",
+        notes="Canonical service-area-quarter CSV rebuilt from official NDIA plan-budget, utilisation, payments and active-provider datasets.",
     ),
     SourceSpec(
         source_name="ndia_service_type_quarter_curated",
@@ -108,7 +108,7 @@ SOURCE_SPECS = [
         local_file=SERVICE_TYPE_SOURCE,
         geography="NDIA Service Area",
         geography_vintage="LGA 2021 assembled service areas; source release geography",
-        reference_period="2024Q2-2026Q1",
+        reference_period="FY2023-24 Q4-FY2025-26 Q3",
         notes="Existing curated publication asset reused for support-type Tableau output.",
     ),
     SourceSpec(
@@ -118,7 +118,7 @@ SOURCE_SPECS = [
         local_file=HISTORICAL_NDIA_SOURCE,
         geography="NDIA Service Area",
         geography_vintage="source release geography",
-        reference_period="2022Q4-2025Q2",
+        reference_period="FY2022-23 Q2-FY2024-25 Q4",
         notes="Contains active participants and plan-value measures for earlier quarters.",
     ),
     SourceSpec(

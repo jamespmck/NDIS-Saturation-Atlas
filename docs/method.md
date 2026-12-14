@@ -1,4 +1,8 @@
-﻿# Method
+> **Archived historical material — not the active dashboard method.**
+>
+> This document preserves an earlier analytical design or implementation review. Its benchmark definitions, service coverage, remoteness status, forecasts and supply-language statements may describe superseded behaviour. For the current six-view implementation, use [service_type_dashboard.md](service_type_dashboard.md) and [calculations.md](calculations.md). Current workforce research is in [workforce_metrics.md](workforce_metrics.md). The atlas does not claim to visualise access or rights metrics or provide a complete picture of workforce capability.
+
+# Method
 
 ## Purpose
 

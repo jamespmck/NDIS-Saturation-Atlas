@@ -4,6 +4,8 @@ __pycache__/
 *.pyo
 *.pyd
 .pytest_cache/
+.pytest-tmp/
+.pytest-tmp-*/
 pytest-cache-files-*/
 
 # Virtual environments and local configuration
@@ -58,6 +60,7 @@ data/published/national_benchmark_wide_2024_present.csv
 data/published/ndis_service_area_total_row_build_audit.csv
 data/audits/_test_workbook_*.twb
 data/audits/_test_atlas_*.geojson
+data/audits/_test_streamlit_*.geojson
 
 # Do not commit rendered outputs except the deployment boundary GeoJSON
 outputs/*
@@ -69,6 +72,8 @@ outputs/tableau/*
 !outputs/tableau/NDIS-Saturation-Atlas.twb
 !outputs/tableau/NDIS-Saturation-Atlas.public.twb
 !outputs/tableau/NDIS-Saturation-Atlas.public.hyper
+!outputs/tableau/NDIS-Saturation-Atlas.public-polygon.twb
+!outputs/tableau/NDIS-Saturation-Atlas.public-polygon.hyper
 outputs/codex_pycache/
 outputs/streamlit*.log
 hyperd.log
@@ -77,3 +82,7 @@ hyperd.log
 *.zip
 *.7z
 *.rar
+
+.codex/
+.test_tmp/
+.streamlit/*.log

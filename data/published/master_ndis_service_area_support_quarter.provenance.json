@@ -1,0 +1,3310 @@
+{
+  "generated_at_utc": "2026-11-24T04:19:04.007849+00:00",
+  "grain": "quarter_end_date, ndis_service_area, support_type",
+  "row_count": 16887,
+  "quarter_count": 16,
+  "geography_count": 82,
+  "support_types": [
+    "All supports",
+    "Speech therapy",
+    "Occupational therapy",
+    "Physiotherapy",
+    "Psychology",
+    "Support coordination",
+    "Supported independent living (SIL)",
+    "Plan management",
+    "Personal care",
+    "Community participation",
+    "Early childhood supports",
+    "Assistive technology",
+    "Home modifications"
+  ],
+  "output_sha256": "356ec0a9e46b9da41835197cce14098f74d0bd777129453d75c4bf6f08b3744b",
+  "canonical_input_kind": "provided_dataframe",
+  "canonical_input_sha256": "9cb1f73ff862e7150301c1f52e382c673b0518a23789453a1c19a597245b6f4a",
+  "canonical_retained_file": null,
+  "inputs": [
+    {
+      "path": "data\\raw\\ndia\\payments_2024-09-30.csv",
+      "sha256": "ae39e85647f2a6e87c02b6c19824ff093bca0584bb2c2388472639b2ba2dd140",
+      "size_bytes": 13668626,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4479/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2024-09-30",
+        "retrieved_at_utc": "2026-11-09T14:16:30.594640+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "ae39e85647f2a6e87c02b6c19824ff093bca0584bb2c2388472639b2ba2dd140",
+        "size_bytes": 13668626,
+        "file_name": "payments_2024-09-30.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2024-12-31.csv",
+      "sha256": "681a6fb18517fa4aef77db697257edb31f38bab5c4c3f7718ac8d32f5d8e4165",
+      "size_bytes": 13620759,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4478/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2024-12-31",
+        "retrieved_at_utc": "2026-11-09T14:16:30.756349+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "681a6fb18517fa4aef77db697257edb31f38bab5c4c3f7718ac8d32f5d8e4165",
+        "size_bytes": 13620759,
+        "file_name": "payments_2024-12-31.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2025-03-31.csv",
+      "sha256": "a45c43a8584c665f67b0451949a2c0f8654d6977442e20791733e9ab1624b114",
+      "size_bytes": 13498614,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4477/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2025-03-31",
+        "retrieved_at_utc": "2026-11-09T14:16:30.880442+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "a45c43a8584c665f67b0451949a2c0f8654d6977442e20791733e9ab1624b114",
+        "size_bytes": 13498614,
+        "file_name": "payments_2025-03-31.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2025-06-30.csv",
+      "sha256": "38b9bcc5a4816898a9aa5e24dcb2d78cfd5cc42fe2e9975fdc263d3eabeb820c",
+      "size_bytes": 13435384,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4476/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2025-06-30",
+        "retrieved_at_utc": "2026-11-09T14:16:31.052849+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "38b9bcc5a4816898a9aa5e24dcb2d78cfd5cc42fe2e9975fdc263d3eabeb820c",
+        "size_bytes": 13435384,
+        "file_name": "payments_2025-06-30.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2025-09-30.csv",
+      "sha256": "5a01468862c78d4bee8d49d8fcfce92bd9314bb009d194f4a5e93af86de65ac4",
+      "size_bytes": 14892418,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4475/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2025-09-30",
+        "retrieved_at_utc": "2026-11-09T14:16:31.191001+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "5a01468862c78d4bee8d49d8fcfce92bd9314bb009d194f4a5e93af86de65ac4",
+        "size_bytes": 14892418,
+        "file_name": "payments_2025-09-30.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2025-12-31.csv",
+      "sha256": "6c769e594ce98551e6578ba8fd496717e1fe28f8d3ab6d7032068c03ccceb4c2",
+      "size_bytes": 14614255,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4488/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2025-12-31",
+        "retrieved_at_utc": "2026-11-09T14:16:31.334440+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "6c769e594ce98551e6578ba8fd496717e1fe28f8d3ab6d7032068c03ccceb4c2",
+        "size_bytes": 14614255,
+        "file_name": "payments_2025-12-31.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2026-03-31.csv",
+      "sha256": "7cdcddd321794cf48f332a694075ab719d43e42e616dacc19e8c0f18f1d6547c",
+      "size_bytes": 14367046,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": null,
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2026-03-31",
+        "retrieved_at_utc": null,
+        "retrieval_status": "retained_manifest",
+        "sha256": "7cdcddd321794cf48f332a694075ab719d43e42e616dacc19e8c0f18f1d6547c",
+        "size_bytes": 14367046,
+        "file_name": "payments_2026-03-31.csv"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2026-06-30.csv",
+      "sha256": "cc724d048067d6c7da34e93cd21191ee458a2a039b930e40cfa6e4946770a56f",
+      "size_bytes": 14188180,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": null,
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2026-06-30",
+        "retrieved_at_utc": null,
+        "retrieval_status": "retained_manifest",
+        "sha256": "cc724d048067d6c7da34e93cd21191ee458a2a039b930e40cfa6e4946770a56f",
+        "size_bytes": 14188180,
+        "file_name": "payments_2026-06-30.csv"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\payments_2026-09-30.csv",
+      "sha256": "4de60887e883695d9bfc90f8b70284f9fc347195f733ede8c362fff8d1414d8a",
+      "size_bytes": 18606756,
+      "retained_provenance": {
+        "source_family": "payments",
+        "source_url": "https://dataresearch.ndis.gov.au/media/4622/download?attachment",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+        "reference_period_end": "2026-09-30",
+        "retrieved_at_utc": "2026-11-24T02:45:42.031952+00:00",
+        "retrieval_status": "retained_manifest",
+        "sha256": "4de60887e883695d9bfc90f8b70284f9fc347195f733ede8c362fff8d1414d8a",
+        "size_bytes": 18606756,
+        "file_name": "payments_2026-09-30.csv",
+        "source_payload_format": "csv",
+        "normalisation": "none"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\sil_participants.csv",
+      "sha256": "3a5acbc495147ce933833bdb0c10194562c23035607e22f9c20a36d90e6f7cd8",
+      "size_bytes": 75229,
+      "retained_provenance": {
+        "source_url": "https://dataresearch.ndis.gov.au/media/4269/download?attachment=",
+        "source_page": "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+        "source_family": "sil_participants",
+        "acquisition_method": "official_browser_download_retained",
+        "retained_at_utc": "2026-11-10T00:35:51.676036+00:00",
+        "retrieval_date": "2026-11-10",
+        "original_file_name": "SIL participants data.csv",
+        "sha256": "3a5acbc495147ce933833bdb0c10194562c23035607e22f9c20a36d90e6f7cd8",
+        "size_bytes": 75229,
+        "row_count": 2352,
+        "definition": "Active participants with SIL funding in their current NDIS plan."
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\sil_national_reviewed.csv",
+      "sha256": "5ec79139ff2958cbfaddb56f7960760a89d8ae1300dfa564bcd5f104a65d8055",
+      "size_bytes": 2360,
+      "retained_provenance": {
+        "source": "Official NDIA quarterly reports, Table 10: active participants with SIL supports",
+        "normalised_sha256": "5ec79139ff2958cbfaddb56f7960760a89d8ae1300dfa564bcd5f104a65d8055",
+        "review_method": "Nine explicitly printed observations transcribed and checked against the four source tables. No interpolation or local summation.",
+        "source_values": [
+          {
+            "quarter_end_date": "2024-06-30",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 34850,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8796/download?attachment= ; printed page 66, Table 10, Active participants, year 2024",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2024-09-30",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 35371,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8160/download?attachment= ; printed page 69, Table 10, Active participants, year 2024",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2024-12-31",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 35972,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8283/download?attachment= ; printed page 70, Table 10, Active participants, year 2024",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2025-03-31",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 36432,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8641/download?attachment= ; printed page 67, Table 10, Active participants, year 2025",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2025-06-30",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 36691,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8796/download?attachment= ; printed page 66, Table 10, Active participants, year 2025",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2025-09-30",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 36641,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8160/download?attachment= ; printed page 69, Table 10, Active participants, year 2025",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2025-12-31",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 36755,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8283/download?attachment= ; printed page 70, Table 10, Active participants, year 2025",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2026-03-31",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 36808,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8641/download?attachment= ; printed page 67, Table 10, Active participants, year 2026",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          },
+          {
+            "quarter_end_date": "2026-06-30",
+            "ndis_service_area": "Australia",
+            "support_type": "Supported independent living (SIL)",
+            "funded_plans_count": 36874,
+            "funded_plans_count_source": "https://www.ndis.gov.au/media/8796/download?attachment= ; printed page 66, Table 10, Active participants, year 2026",
+            "funded_plans_count_basis": "active_participants_with_SIL_funding_in_current_plan_at_quarter_end"
+          }
+        ],
+        "scope": "Current funded participants only. Whole-plan funding and cohort utilisation are not substituted for SIL-specific support metrics.",
+        "reviewed_at_utc": "2026-11-10"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\sil_national_reviewed.provenance.json",
+      "sha256": "797f7ab986daf4a3df8c7a29ae228447882fe610ffb87d8044d4dab8f52fe254",
+      "size_bytes": 4639
+    },
+    {
+      "path": "data\\raw\\ndia\\explore_support_coordination_national.csv",
+      "sha256": "294ecc6bf86c68e7f0d8319a402d9fc7d149eeaa2728c610255b385d7483b83a",
+      "size_bytes": 2093,
+      "retained_provenance": {
+        "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+        "source_guide_url": "https://dataresearch.ndis.gov.au/sites/default/files/react_extract/public_market_data/build/lib/ExploreDataTool_UserGuide.pdf",
+        "receipt_recorded_at_utc": "2026-11-10T11:50:09.946575+11:00",
+        "retrieved_at_utc": null,
+        "retrieval_time_status": "root_observed_export_event_time_not_supplied_to_parser",
+        "acquisition_method": "Official NDIA Explore Data Download Manager export; UI selection/export performed by root agent",
+        "observed_filters_reported_by": "root",
+        "observed_filters": {
+          "geography": [
+            "All Australia"
+          ],
+          "support_category": [
+            "Capacity Building - Support Coordination"
+          ],
+          "period": [
+            "Q1 FY25/26",
+            "Q2 FY25/26",
+            "Q3 FY25/26",
+            "Q4 FY25/26"
+          ]
+        },
+        "actual_export_categories": [
+          "All",
+          "Capacity Building - Support Coordination"
+        ],
+        "actual_dataset_combinations": 8,
+        "original_export_path_as_supplied": "Explore_Data_2026_11_10.xlsx",
+        "file_name": "explore_support_coordination_national.xlsx",
+        "sha256": "439a438a682a9680def7698454a1d5dcd54858405388f47fa6939ee4bb078055",
+        "size_bytes": 503334,
+        "sheet_names": [
+          "ActPrtpnt by Total",
+          "ActPrtpnt by Age Group",
+          "ActPrtpnt by Primary Disability",
+          "ActPrtpnt by Level of Function",
+          "ActPrtpnt by Remoteness Rating",
+          "ActPrtpnt by FNP status",
+          "ActPrtpnt by CALD status",
+          "ActPrtpnt by SIL or SDA",
+          "Market by Total",
+          "Market by Age Group",
+          "Market by Primary Disability",
+          "Market by Level of Function",
+          "Market by Remoteness Rating",
+          "Market by FNP status",
+          "Market by CALD status",
+          "Market by SIL or SDA",
+          "Provider by Total",
+          "Provider by Age Group",
+          "Provider by Primary Disability",
+          "Provider by Level of Function",
+          "Provider by Remoteness Rating",
+          "Provider by FNP status",
+          "Provider by CALD status",
+          "Provider by SIL or SDA"
+        ],
+        "total_sheets": {
+          "ActPrtpnt by Total": {
+            "rows": 8,
+            "columns": [
+              "Period",
+              "State/Territory",
+              "Support Category",
+              "Active participants",
+              "Average committed support",
+              "Average payments"
+            ]
+          },
+          "Market by Total": {
+            "rows": 8,
+            "columns": [
+              "Period",
+              "State/Territory",
+              "Support Category",
+              "Market concentration",
+              "Payments",
+              "Committed supports",
+              "Utilisation"
+            ]
+          },
+          "Provider by Total": {
+            "rows": 8,
+            "columns": [
+              "Period",
+              "State/Territory",
+              "Support Category",
+              "Active provider",
+              "Participants per provider",
+              "Provider growth",
+              "Provider shrink"
+            ]
+          }
+        },
+        "normalised_file_name": "explore_support_coordination_national.csv",
+        "normalised_sha256": "294ecc6bf86c68e7f0d8319a402d9fc7d149eeaa2728c610255b385d7483b83a",
+        "normalisation": "one-to-one join of the three total sheets by Period, State/Territory and Support Category; select only the named category; parse currency and financial-quarter labels; preserve other sheets in original workbook",
+        "metric_basis": {
+          "active_participants": "Official guide: eligible people with an approved plan, including expired plans where the person has not exited; selected-period end count. Category selection narrows the cohort; do not describe this as receipt of a service.",
+          "average_committed_support_6m_aud": "Six-month exposure committed supports divided by participants with approved plans at selected-period end; explicitly not annualised.",
+          "utilisation_exposure_pct": "Payments divided by plan budgets over the same exposure period, as reported by Explore.",
+          "active_providers_reported_count": "Current Explore help observed by root: six-month exposure with agency/plan-managed activity and self-managed inclusion since Q2 FY2023-24. Preserve as a separate scope from the canonical registered-provider quarterly series; do not concatenate."
+        },
+        "quality_findings": [
+          "All-support totals export 326,205 active providers at Q4 FY2025-26. Current help reports a broader management population and six-month exposure than the canonical registered-provider quarterly series, so these series must remain distinct.",
+          "Support Coordination Participants per provider is zero in every quarter despite positive participants and providers; preserve as unusable rather than a true zero or a replacement ratio.",
+          "No service-area records were acquired. Four national quarters only; broad support categories are not item-level Speech Therapy data.",
+          "Exact six-month exposure start/end dates and any lag were not exported/independently verified; no dates have been inferred."
+        ],
+        "safe_integration": "National Support Coordination four-quarter fine-service context only. Active-participant end-period stock, six-month average committed support (not annualised), exposure utilisation, and explicitly scoped broader-provider count may be retained as separate source series. No service-area/Speech Therapy coverage is supplied; no zero exported participants/provider ratio is accepted.",
+        "current_provider_definition_receipt": {
+          "observed_by": "root agent in current official Explore help UI",
+          "reported_to_parser_at_utc": "2026-11-10T11:51:31.237215+11:00",
+          "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+          "definition_as_reported_by_root": "Active providers over six months exposure, Agency OR plan-managed activity, with self-managed activity included since Q2 FY2023-24.",
+          "supersedes": "The older official PDF glossary describes agency-managed payments only and does not capture the scope expansion reported in current UI help.",
+          "verbatim_text_status": "Root summary of current UI help; parser has not independently opened the root browser."
+        },
+        "provider_definition_current_ui": "Active providers over six months exposure, Agency OR plan-managed activity, with self-managed activity included since Q2 FY2023-24.",
+        "provider_definition_observation_source": "root_browser_help_2026-11-10"
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\explore_support_coordination_national.provenance.json",
+      "sha256": "04d171947f077b065a160e1debb7aa98cb6c3af104843c5215cef27a33868f76",
+      "size_bytes": 6258
+    },
+    {
+      "path": "data\\raw\\ndia\\explore_support_coordination_local.csv",
+      "sha256": "df1e1d93a0934b4a552e72424e7171f0d46b0390026621c84e2fbd9a7df5e44f",
+      "size_bytes": 239652,
+      "retained_provenance": {
+        "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+        "normalised_at_utc": "2026-11-10T03:56:25.422639+00:00",
+        "normalisation": "One-to-one join of three Total sheets; exact named category only; no sums, interpolation, annualisation or all-support substitution.",
+        "sources": [
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_001.xlsx",
+            "sha256": "a60b3b82f32c7f3d32c130261db9dc78d87f9e0240471155b1c94169ff0253b6",
+            "size_bytes": 1247657,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Central Coast, NSW",
+              "Far West, NSW",
+              "Hunter New England, NSW"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Central Coast, NSW",
+                "ndis_service_area": "Central Coast"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Far West, NSW",
+                "ndis_service_area": "Far West"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Hunter New England, NSW",
+                "ndis_service_area": "Hunter New England"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_002.xlsx",
+            "sha256": "35f5511bf73970dac950c66b9bd9bc35d0843ce8c7aacc5e922d59291378094f",
+            "size_bytes": 1298422,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Illawarra Shoalhaven, NSW",
+              "Mid North Coast, NSW",
+              "Murrumbidgee, NSW"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Illawarra Shoalhaven, NSW",
+                "ndis_service_area": "Illawarra Shoalhaven"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Mid North Coast, NSW",
+                "ndis_service_area": "Mid North Coast"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Murrumbidgee, NSW",
+                "ndis_service_area": "Murrumbidgee"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_003.xlsx",
+            "sha256": "7020398aa34edebbaaaad4c5414075b1b597da768c184167542616ab0d7e204e",
+            "size_bytes": 1302462,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Nepean Blue Mountains, NSW",
+              "North Sydney, NSW",
+              "Northern NSW, NSW"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Nepean Blue Mountains, NSW",
+                "ndis_service_area": "Nepean Blue Mountains"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "North Sydney, NSW",
+                "ndis_service_area": "North Sydney"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Northern NSW, NSW",
+                "ndis_service_area": "Northern NSW"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_004.xlsx",
+            "sha256": "b089012b74645e66933b7f832c4291c60110d96dc112be8ccc6f69ed909d331c",
+            "size_bytes": 1294348,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "South Eastern Sydney, NSW",
+              "South Western Sydney, NSW",
+              "Southern NSW, NSW"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "South Eastern Sydney, NSW",
+                "ndis_service_area": "South Eastern Sydney"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "South Western Sydney, NSW",
+                "ndis_service_area": "South Western Sydney"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Southern NSW, NSW",
+                "ndis_service_area": "Southern NSW"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_005.xlsx",
+            "sha256": "38ea0382b09c07da5dc2ed508df3ceb0d4881eb67052f2e5d2ddc47839259854",
+            "size_bytes": 1251966,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Sydney, NSW",
+              "Western NSW, NSW",
+              "Western Sydney, NSW"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Sydney, NSW",
+                "ndis_service_area": "Sydney"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Western NSW, NSW",
+                "ndis_service_area": "Western NSW"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Western Sydney, NSW",
+                "ndis_service_area": "Western Sydney"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_006.xlsx",
+            "sha256": "19ce26118955cbdf9e55f9879b48a99b01a8f04737151e3aec6f968bbf02885d",
+            "size_bytes": 1263432,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Barwon, VIC",
+              "Bayside Peninsula, VIC",
+              "Brimbank Melton, VIC"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Barwon, VIC",
+                "ndis_service_area": "Barwon"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Bayside Peninsula, VIC",
+                "ndis_service_area": "Bayside Peninsula"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Brimbank Melton, VIC",
+                "ndis_service_area": "Brimbank Melton"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_007.xlsx",
+            "sha256": "df66f50f1b3078063b920adaa379288f520a70cceaffb8146a36bff3c5ece725",
+            "size_bytes": 1267244,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Central Highlands, VIC",
+              "Goulburn, VIC",
+              "Hume Moreland, VIC"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Central Highlands, VIC",
+                "ndis_service_area": "Central Highlands"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Goulburn, VIC",
+                "ndis_service_area": "Goulburn"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Hume Moreland, VIC",
+                "ndis_service_area": "Hume Moreland"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_008.xlsx",
+            "sha256": "79661729a655db8d3566e5a4d1550a31d9942efe7102fe8f114e3e2e37ae97b7",
+            "size_bytes": 1251392,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Inner East Melbourne, VIC",
+              "Inner Gippsland, VIC",
+              "Loddon, VIC"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Inner East Melbourne, VIC",
+                "ndis_service_area": "Inner East Melbourne"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Inner Gippsland, VIC",
+                "ndis_service_area": "Inner Gippsland"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Loddon, VIC",
+                "ndis_service_area": "Loddon"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_009.xlsx",
+            "sha256": "5c2ab12f34902447d619a171c0750632e5d5c097e1c33d1944eb78cb726f32ab",
+            "size_bytes": 1253614,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Mallee, VIC",
+              "North East Melbourne, VIC",
+              "Outer East Melbourne, VIC"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Mallee, VIC",
+                "ndis_service_area": "Mallee"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "North East Melbourne, VIC",
+                "ndis_service_area": "North East Melbourne"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Outer East Melbourne, VIC",
+                "ndis_service_area": "Outer East Melbourne"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_010.xlsx",
+            "sha256": "1b4131c2b431f759f95a963cb1d486948be6521bb1ef2b94c8df1a7ad959a7ad",
+            "size_bytes": 1260513,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Outer Gippsland, VIC",
+              "Ovens Murray, VIC",
+              "Southern Melbourne, VIC"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Outer Gippsland, VIC",
+                "ndis_service_area": "Outer Gippsland"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Ovens Murray, VIC",
+                "ndis_service_area": "Ovens Murray"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Southern Melbourne, VIC",
+                "ndis_service_area": "Southern Melbourne"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_011.xlsx",
+            "sha256": "c36ff095d0d739c0e5e1055f15d4c1ed568c427f48a4be5b7a8dc765afa89263",
+            "size_bytes": 861780,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 8,
+                "excluded_rows": {
+                  "All": 8
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 8,
+                "excluded_rows": {
+                  "All": 8
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 8,
+                "excluded_rows": {
+                  "All": 8
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 8,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Western District, VIC",
+              "Western Melbourne, VIC"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Western District, VIC",
+                "ndis_service_area": "Western District"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Western Melbourne, VIC",
+                "ndis_service_area": "Western Melbourne"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_012.xlsx",
+            "sha256": "06b2e77f6dc315384b5f90c309e14374c68b63e328fcda3929fc6d2660a6e19a",
+            "size_bytes": 1229320,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Beenleigh, QLD",
+              "Brisbane, QLD",
+              "Bundaberg, QLD"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Beenleigh, QLD",
+                "ndis_service_area": "Beenleigh"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Brisbane, QLD",
+                "ndis_service_area": "Brisbane"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Bundaberg, QLD",
+                "ndis_service_area": "Bundaberg"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_013.xlsx",
+            "sha256": "afd2e2d7dbebd063124818d316ee33de940ec24229856728441b37d856e813a2",
+            "size_bytes": 1278208,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Caboolture-Strathpine, QLD",
+              "Cairns, QLD",
+              "Ipswich, QLD"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Caboolture-Strathpine, QLD",
+                "ndis_service_area": "Caboolture/Strathpine"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Cairns, QLD",
+                "ndis_service_area": "Cairns"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Ipswich, QLD",
+                "ndis_service_area": "Ipswich"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_014.xlsx",
+            "sha256": "c27aa21783ca706f6df56ba8a02456e327ebd1d031b3ad7bc6e1835e3c0145dc",
+            "size_bytes": 1270472,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Mackay, QLD",
+              "Maroochydore, QLD",
+              "Maryborough, QLD"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Mackay, QLD",
+                "ndis_service_area": "Mackay"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Maroochydore, QLD",
+                "ndis_service_area": "Maroochydore"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Maryborough, QLD",
+                "ndis_service_area": "Maryborough"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_015.xlsx",
+            "sha256": "669f3343ad60d2d31811d515008662d089980a9fa1617dce27b2d840fca29cc9",
+            "size_bytes": 1281482,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Robina, QLD",
+              "Rockhampton, QLD",
+              "Toowoomba, QLD"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Robina, QLD",
+                "ndis_service_area": "Robina"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Rockhampton, QLD",
+                "ndis_service_area": "Rockhampton"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Toowoomba, QLD",
+                "ndis_service_area": "Toowoomba"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_016.xlsx",
+            "sha256": "18922c5f4893300afc42eaed6f53d541c81d079fa1c81ab3c83f8eeb9a68cfab",
+            "size_bytes": 451518,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 4,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Townsville, QLD"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Townsville, QLD",
+                "ndis_service_area": "Townsville"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_017.xlsx",
+            "sha256": "5f50bdd0aa83b7ea117ebe62a03bfae74032e8b0ac163864991f5a1dd370e1e4",
+            "size_bytes": 1227318,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Central North Metro, WA",
+              "Central South Metro, WA",
+              "Goldfields-Esperance, WA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Central North Metro, WA",
+                "ndis_service_area": "Central North Metro"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Central South Metro, WA",
+                "ndis_service_area": "Central South Metro"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Goldfields-Esperance, WA",
+                "ndis_service_area": "Goldfields-Esperance"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_018.xlsx",
+            "sha256": "4c3704cfbd871cf9ee36a77ccd5f5e3241d1fd8626969c4014b1c2580ac5a692",
+            "size_bytes": 1239199,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Great Southern, WA",
+              "Illawarra Shoalhaven, NSW",
+              "Kimberley-Pilbara, WA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Great Southern, WA",
+                "ndis_service_area": "Great Southern"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Illawarra Shoalhaven, NSW",
+                "ndis_service_area": "Illawarra Shoalhaven"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Kimberley-Pilbara, WA",
+                "ndis_service_area": "Kimberley-Pilbara"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_019.xlsx",
+            "sha256": "70a496468e32cca761250a1d6c4c219cf72fca4c4b21984a38166c71e8ff2356",
+            "size_bytes": 1237058,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Midwest-Gascoyne, WA",
+              "North East Metro, WA",
+              "North Metro, WA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Midwest-Gascoyne, WA",
+                "ndis_service_area": "Midwest-Gascoyne"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "North East Metro, WA",
+                "ndis_service_area": "North East Metro"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "North Metro, WA",
+                "ndis_service_area": "North Metro"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_020.xlsx",
+            "sha256": "11c239c06a498ee83b09f61b8e8ee901f10e71720533bb87ec170a035ce7f073",
+            "size_bytes": 1237273,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "South East Metro, WA",
+              "South Metro, WA",
+              "South West, WA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "South East Metro, WA",
+                "ndis_service_area": "South East Metro"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "South Metro, WA",
+                "ndis_service_area": "South Metro"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "South West, WA",
+                "ndis_service_area": "South West"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_021.xlsx",
+            "sha256": "8219a783289933028b83fed4b5c0a14311149742866cfbd8e9aa80c6129118a6",
+            "size_bytes": 432947,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 4,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Wheat Belt, WA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Wheat Belt, WA",
+                "ndis_service_area": "Wheat Belt"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_022.xlsx",
+            "sha256": "9bfb79ffdff8b52e17927bf3d25bc19a6b8db3b2d210d9a6cc12aae058049f6d",
+            "size_bytes": 1238291,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Adelaide Hills, SA",
+              "Barossa  Light and Lower North, SA",
+              "Eastern Adelaide, SA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Adelaide Hills, SA",
+                "ndis_service_area": "Adelaide Hills"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Barossa  Light and Lower North, SA",
+                "ndis_service_area": "Barossa, Light and Lower North"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Eastern Adelaide, SA",
+                "ndis_service_area": "Eastern Adelaide"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_023.xlsx",
+            "sha256": "d8e19cc185cad96e804f7ea88e221089b38c45992395489bcc22d62133d6c1d6",
+            "size_bytes": 1208021,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Eyre and Western, SA",
+              "Far North (SA), SA",
+              "Fleurieu and Kangaroo Island, SA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Eyre and Western, SA",
+                "ndis_service_area": "Eyre and Western"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Far North (SA), SA",
+                "ndis_service_area": "Far North (SA)"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Fleurieu and Kangaroo Island, SA",
+                "ndis_service_area": "Fleurieu and Kangaroo Island"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_024.xlsx",
+            "sha256": "b69340f1e45fe2078ce223daeb108cec7bf3072d88b0e9784f2de349240f20db",
+            "size_bytes": 1238417,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Limestone Coast, SA",
+              "Murray and Mallee, SA",
+              "Northern Adelaide, SA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Limestone Coast, SA",
+                "ndis_service_area": "Limestone Coast"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Murray and Mallee, SA",
+                "ndis_service_area": "Murray and Mallee"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Northern Adelaide, SA",
+                "ndis_service_area": "Northern Adelaide"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_025.xlsx",
+            "sha256": "27549a0eb4981457df96c61d2a8453058a96cf7480c6c0839bad5b9977c8681f",
+            "size_bytes": 1228120,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Southern Adelaide, SA",
+              "Western Adelaide, SA",
+              "Yorke and Mid North, SA"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Southern Adelaide, SA",
+                "ndis_service_area": "Southern Adelaide"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Western Adelaide, SA",
+                "ndis_service_area": "Western Adelaide"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Yorke and Mid North, SA",
+                "ndis_service_area": "Yorke and Mid North"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_026.xlsx",
+            "sha256": "7219dfb132ed8a464ad6ac0d8e48bc720e85456970a2d6e07b54583b658049a2",
+            "size_bytes": 1254687,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "TAS North West, TAS",
+              "TAS North, TAS",
+              "TAS South East, TAS"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "TAS North, TAS",
+                "ndis_service_area": "TAS North"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "TAS North West, TAS",
+                "ndis_service_area": "TAS North West"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "TAS South East, TAS",
+                "ndis_service_area": "TAS South East"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_027.xlsx",
+            "sha256": "2a6bcb3f4adafa1e9770bf20a36b4f76b5f08b83dda7ad1a1e75b3cf39c30462",
+            "size_bytes": 438263,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 4,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "TAS South West, TAS"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "TAS South West, TAS",
+                "ndis_service_area": "TAS South West"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_028.xlsx",
+            "sha256": "4a07087a49a6bccd8adb065a45227b2859ea64029d812a56814f0c013d5adb2a",
+            "size_bytes": 420207,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 4,
+                "excluded_rows": {
+                  "All": 4
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 4,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "ACT, ACT"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "ACT, ACT",
+                "ndis_service_area": "ACT"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_029.xlsx",
+            "sha256": "77d7718b2828d2e89ee200e11587c096db39b24402db26d7ad167b7d107cdc0e",
+            "size_bytes": 1017564,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 4,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Barkly, NT",
+              "Central Australia, NT",
+              "Darwin Remote, NT"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Barkly, NT",
+                "ndis_service_area": "Barkly"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Central Australia, NT",
+                "ndis_service_area": "Central Australia"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Darwin Remote, NT",
+                "ndis_service_area": "Darwin Remote"
+              }
+            ]
+          },
+          {
+            "source_url": "https://dataresearch.ndis.gov.au/explore-data",
+            "file_name": "explore_support_coordination_local_030.xlsx",
+            "sha256": "a710368298d84c46e40025b17409c77ff57ae8ac201f577732dbf84aeed81e36",
+            "size_bytes": 1036740,
+            "total_sheets": {
+              "ActPrtpnt by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active participants",
+                  "Average committed support",
+                  "Average payments"
+                ]
+              },
+              "Market by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Market concentration",
+                  "Payments",
+                  "Committed supports",
+                  "Utilisation"
+                ]
+              },
+              "Provider by Total": {
+                "retained_rows": 12,
+                "excluded_rows": {
+                  "All": 12
+                },
+                "identical_duplicate_rows": 0,
+                "headers": [
+                  "Period",
+                  "Service District",
+                  "Support Category",
+                  "Active provider",
+                  "Participants per provider",
+                  "Provider growth",
+                  "Provider shrink"
+                ]
+              }
+            },
+            "row_count": 12,
+            "reconciliation_mismatches": 0,
+            "retrieved_at_utc": null,
+            "retrieval_time_status": "not_supplied_to_normaliser",
+            "actual_export_periods": [
+              "Q1 FY25/26",
+              "Q2 FY25/26",
+              "Q3 FY25/26",
+              "Q4 FY25/26"
+            ],
+            "actual_export_geographies": [
+              "Darwin Urban, NT",
+              "East Arnhem, NT",
+              "Katherine, NT"
+            ],
+            "geography_label_mappings": [
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Darwin Urban, NT",
+                "ndis_service_area": "Darwin Urban"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "East Arnhem, NT",
+                "ndis_service_area": "East Arnhem"
+              },
+              {
+                "geography_source_column": "Service District",
+                "geography_source_value": "Katherine, NT",
+                "ndis_service_area": "Katherine"
+              }
+            ]
+          }
+        ],
+        "row_count": 320,
+        "identical_repeated_observations": 4,
+        "excluded_national_observations": 0,
+        "provider_definition_current_ui": "Active providers over six months exposure, Agency OR plan-managed activity, with self-managed activity included since Q2 FY2023-24.",
+        "provider_definition_observation_source": "root_browser_help_2026-11-10",
+        "provider_definition_receipt_sha256": "04d171947f077b065a160e1debb7aa98cb6c3af104843c5215cef27a33868f76",
+        "metric_basis": {
+          "active_participants": "Official guide: eligible people with an approved plan, including expired plans where the person has not exited; selected-period end count. Category selection narrows the cohort; do not describe this as receipt of a service.",
+          "average_committed_support_6m_aud": "Six-month exposure committed supports divided by participants with approved plans at selected-period end; explicitly not annualised.",
+          "utilisation_exposure_pct": "Payments divided by plan budgets over the same exposure period, as reported by Explore.",
+          "active_providers_reported_count": "Current Explore help observed by root: six-month exposure with agency/plan-managed activity and self-managed inclusion since Q2 FY2023-24. Preserve as a separate scope from the canonical registered-provider quarterly series; do not concatenate."
+        },
+        "exposure_alignment_status": "exact_start_end_not_exported_or_verified",
+        "coverage": {
+          "expected_areas": [
+            "ACT",
+            "Adelaide Hills",
+            "Barkly",
+            "Barossa, Light and Lower North",
+            "Barwon",
+            "Bayside Peninsula",
+            "Beenleigh",
+            "Brimbank Melton",
+            "Brisbane",
+            "Bundaberg",
+            "Caboolture/Strathpine",
+            "Cairns",
+            "Central Australia",
+            "Central Coast",
+            "Central Highlands",
+            "Central North Metro",
+            "Central South Metro",
+            "Darwin Remote",
+            "Darwin Urban",
+            "East Arnhem",
+            "Eastern Adelaide",
+            "Eyre and Western",
+            "Far North (SA)",
+            "Far West",
+            "Fleurieu and Kangaroo Island",
+            "Goldfields-Esperance",
+            "Goulburn",
+            "Great Southern",
+            "Hume Moreland",
+            "Hunter New England",
+            "Illawarra Shoalhaven",
+            "Inner East Melbourne",
+            "Inner Gippsland",
+            "Ipswich",
+            "Katherine",
+            "Kimberley-Pilbara",
+            "Limestone Coast",
+            "Loddon",
+            "Mackay",
+            "Mallee",
+            "Maroochydore",
+            "Maryborough",
+            "Mid North Coast",
+            "Midwest-Gascoyne",
+            "Murray and Mallee",
+            "Murrumbidgee",
+            "Nepean Blue Mountains",
+            "North East Melbourne",
+            "North East Metro",
+            "North Metro",
+            "North Sydney",
+            "Northern Adelaide",
+            "Northern NSW",
+            "Outer East Melbourne",
+            "Outer Gippsland",
+            "Ovens Murray",
+            "Robina",
+            "Rockhampton",
+            "South East Metro",
+            "South Eastern Sydney",
+            "South Metro",
+            "South West",
+            "South Western Sydney",
+            "Southern Adelaide",
+            "Southern Melbourne",
+            "Southern NSW",
+            "Sydney",
+            "TAS North",
+            "TAS North West",
+            "TAS South East",
+            "TAS South West",
+            "Toowoomba",
+            "Townsville",
+            "Western Adelaide",
+            "Western District",
+            "Western Melbourne",
+            "Western NSW",
+            "Western Sydney",
+            "Wheat Belt",
+            "Yorke and Mid North"
+          ],
+          "expected_quarters": [
+            "FY2025-26 Q1",
+            "FY2025-26 Q2",
+            "FY2025-26 Q3",
+            "FY2025-26 Q4"
+          ],
+          "expected_area_quarter_count": 320,
+          "observed_area_quarter_count": 320,
+          "missing_area_quarters": [],
+          "unexpected_area_quarters": []
+        },
+        "reconciliation_mismatches": [
+          {
+            "quarter": "FY2025-26 Q1",
+            "ndis_service_area": "Barkly",
+            "support_category": "Capacity Building - Support Coordination",
+            "reconciliation_note": "utilisation_does_not_reconcile_with_rounded_exposure_totals"
+          },
+          {
+            "quarter": "FY2025-26 Q2",
+            "ndis_service_area": "Barkly",
+            "support_category": "Capacity Building - Support Coordination",
+            "reconciliation_note": "utilisation_does_not_reconcile_with_rounded_exposure_totals"
+          },
+          {
+            "quarter": "FY2025-26 Q3",
+            "ndis_service_area": "Barkly",
+            "support_category": "Capacity Building - Support Coordination",
+            "reconciliation_note": "utilisation_does_not_reconcile_with_rounded_exposure_totals"
+          },
+          {
+            "quarter": "FY2025-26 Q4",
+            "ndis_service_area": "Barkly",
+            "support_category": "Capacity Building - Support Coordination",
+            "reconciliation_note": "utilisation_does_not_reconcile_with_rounded_exposure_totals"
+          }
+        ],
+        "suppression_counts": {
+          "active_participants_end_selected_period": 0,
+          "average_committed_support_6m_aud": 0,
+          "average_payments_reported_aud": 0,
+          "payments_exposure_aud": 0,
+          "committed_supports_exposure_aud": 0,
+          "utilisation_exposure_pct": 0,
+          "top10_payment_share_exposure_pct": 0,
+          "active_providers_reported_count": 0,
+          "participants_per_provider_exported": 0
+        },
+        "normalised_file_name": "explore_support_coordination_local.csv",
+        "normalised_sha256": "df1e1d93a0934b4a552e72424e7171f0d46b0390026621c84e2fbd9a7df5e44f",
+        "acquisition_reported_by": "Root agent performing official NDIA Explore Data Download Manager exports in the in-app browser",
+        "acquisition_evidence_status": "Thirty retained XLSX files independently parsed and hashed; UI acquisition reported by root. Separate acquisition manifest not used as a coverage control because root reported its completed counter was stale.",
+        "reviewed_reconciliation_exceptions": [
+          {
+            "quarter_end_date": "2025-09-30",
+            "ndis_service_area": "Barkly",
+            "metric": "mean_plan_utilisation",
+            "reported_payments_exposure_aud": 500000.0,
+            "reported_utilisation_pct": 68.0,
+            "review_note": "Raw workbook checked: published utilisation retained independently; exported payments do not reconstruct it. No rounding explanation verified; discrepancy remains visible, not resolved."
+          },
+          {
+            "quarter_end_date": "2025-12-31",
+            "ndis_service_area": "Barkly",
+            "metric": "mean_plan_utilisation",
+            "reported_payments_exposure_aud": 500000.0,
+            "reported_utilisation_pct": 64.0,
+            "review_note": "Raw workbook checked: published utilisation retained independently; exported payments do not reconstruct it. No rounding explanation verified; discrepancy remains visible, not resolved."
+          },
+          {
+            "quarter_end_date": "2026-03-31",
+            "ndis_service_area": "Barkly",
+            "metric": "mean_plan_utilisation",
+            "reported_payments_exposure_aud": 500000.0,
+            "reported_utilisation_pct": 64.0,
+            "review_note": "Raw workbook checked: published utilisation retained independently; exported payments do not reconstruct it. No rounding explanation verified; discrepancy remains visible, not resolved."
+          },
+          {
+            "quarter_end_date": "2026-06-30",
+            "ndis_service_area": "Barkly",
+            "metric": "mean_plan_utilisation",
+            "reported_payments_exposure_aud": 500000.0,
+            "reported_utilisation_pct": 60.0,
+            "review_note": "Raw workbook checked: published utilisation retained independently; exported payments do not reconstruct it. No rounding explanation verified; discrepancy remains visible, not resolved."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data\\raw\\ndia\\explore_support_coordination_local.provenance.json",
+      "sha256": "13e3513c8fe5bfd0d0e22018b784792f495b99cc10b94d47affd0320936f8ab5",
+      "size_bytes": 85326
+    }
+  ],
+  "mapping_definitions": {
+    "All supports": "Official all-support observations; no summation of service types.",
+    "Speech therapy": "Six explicitly identified speech-pathology therapy item codes; excludes speech devices.",
+    "Occupational therapy": "Item description explicitly identifies an occupational therapist.",
+    "Physiotherapy": "Item description explicitly identifies physiotherapy/physiotherapist; excludes exercise physiology.",
+    "Psychology": "Item description explicitly identifies psychology/psychologist.",
+    "Support coordination": "Exact official Support Coordination category.",
+    "Supported independent living (SIL)": "Current-plan SIL-funded participants; payment items explicitly name Supported Independent Living or SIL.",
+    "Plan management": "Explicit plan-management item codes 14_031_0127_8_3, 14_033_0127_8_3, 14_034_0127_8_3.",
+    "Personal care": "Daily Activities items explicitly naming self-care; does not include all Daily Activities or equipment.",
+    "Community participation": "Exact Core and Capacity Building social/community/civic participation categories.",
+    "Early childhood supports": "Daily Activities/CB Daily Activity items explicitly naming early-childhood intervention or EC therapy; excludes equipment.",
+    "Assistive technology": "Exact official Assistive Technology category.",
+    "Home modifications": "Exact official Home Modifications category."
+  },
+  "speech_item_codes": [
+    "01_653_0118_1_3",
+    "01_665_0128_1_3",
+    "10_622_0128_5_3",
+    "15_604_0118_1_3",
+    "15_622_0118_1_3",
+    "15_622_0128_1_3"
+  ],
+  "builder_sha256": "6f4cf15b37682e5b415f2d51f069e1c989a6ea17c7107fcf5f2c4571f2a6a5bb",
+  "core_metric_bases": {
+    "funded_plans_count": "active_participants_with_current_approved_plan_at_quarter_end",
+    "mean_plan_funding": "average_annualised_committed_support_budget_AUD",
+    "mean_plan_utilisation": "aggregate_payments_divided_by_budget_same_source_exposure_percent",
+    "active_provider_count_quarter": "unique_registered_providers_paid_by_NDIA_in_reporting_quarter_agency_managed_only"
+  },
+  "reviewed_SC_explore_bases": {
+    "funded_plans_count": "active_participants_with_current_approved_plan_at_quarter_end",
+    "mean_plan_funding": "average_committed_support_six_month_exposure_AUD_not_annualised",
+    "mean_plan_utilisation": "aggregate_payments_divided_by_budget_same_six_month_exposure_percent",
+    "active_provider_count_quarter": "unique_active_providers_paid_over_six_month_exposure_agency_plan_and_self_managed"
+  },
+  "limitations": [
+    "Service types overlap; never sum them into an all-support total.",
+    "Item participant counts are not unique across items and are not funded-plan counts.",
+    "Payments are preceding-12-month flows; SIL funded participants are current-plan stocks.",
+    "Suppressed/unpublished measures remain missing; fine types never inherit area/class metrics.",
+    "Reported item payment totals with suppression are incomplete, not full service expenditure.",
+    "Unclassified self-managed payments cannot be assigned to a profession from item descriptions.",
+    "National item-payment subtotals remain missing when only national category aggregates are published.",
+    "National and service-area Support Coordination Explore funding/providers use six-month exposure; never compare their levels directly with annualised funding/quarterly registered provider series.",
+    "Explore exact six-month exposure start/end and any lag remain unverified; no dates are inferred.",
+    "Payment row grain retains class, category, item code and description; codes can have separate historical descriptions.",
+    "Description-based groups are bounded by explicit item descriptions, not exhaustive profession demand."
+  ],
+  "availability_counts_by_type": {
+    "All supports": {
+      "funded_plans_count": 1294,
+      "mean_plan_funding": 1296,
+      "mean_plan_utilisation": 1130,
+      "active_provider_count_quarter": 813
+    },
+    "Assistive technology": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Community participation": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Early childhood supports": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Home modifications": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Occupational therapy": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Personal care": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Physiotherapy": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Plan management": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Psychology": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Speech therapy": {
+      "funded_plans_count": 0,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    },
+    "Support coordination": {
+      "funded_plans_count": 324,
+      "mean_plan_funding": 324,
+      "mean_plan_utilisation": 324,
+      "active_provider_count_quarter": 324
+    },
+    "Supported independent living (SIL)": {
+      "funded_plans_count": 1178,
+      "mean_plan_funding": 0,
+      "mean_plan_utilisation": 0,
+      "active_provider_count_quarter": 0
+    }
+  }
+}

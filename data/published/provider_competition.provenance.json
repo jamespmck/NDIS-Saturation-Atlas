@@ -1,0 +1,9 @@
+{
+  "source_url": "https://dataresearch.ndis.gov.au/media/4231/download?attachment=",
+  "rules_url": "https://dataresearch.ndis.gov.au/media/4259/download?attachment=",
+  "retrieved_utc": "2026-11-24T02:45:44.003156+00:00",
+  "sha256": "729b34b20f918992f18e1aaa87fee33deb5a90a11e25b25054b13cb1e1489345",
+  "rows": 9577,
+  "omitted_ambiguous_historical_rows": 48,
+  "latest_snapshot": "2026-09-30"
+}

@@ -1,0 +1,21 @@
+{
+  "reference_date": "2025-06-30",
+  "national_population_2025_erp": 27613654,
+  "national_source_url": "https://dbr.abs.gov.au/region.html?lyr=aus&rgn=AUS",
+  "national_source_measure": "ERP_P_20, Estimated resident population (no.), 2025",
+  "verified_date": "2026-11-10",
+  "revision_note": "Retained fixed-2025 regional population vintage. The independent ABS national total is not calculated by adding NDIA service areas. Future ABS revisions require an explicit versioned refresh.",
+  "mapping_source_url": "https://dataresearch.ndis.gov.au/media/3218/download?attachment=",
+  "mapping_geography_vintage": "ABS LGA 2021",
+  "lga_code_aliases": {"25250": "24700"},
+  "alias_evidence": {
+    "25250_to_24700": {
+      "from_name": "Moreland (C)",
+      "to_name": "Merri-bek",
+      "rename_source_url": "https://www.merri-bek.vic.gov.au/my-council/about-council/renamingmerri-bek/",
+      "rename_effective_date": "2022-09-26",
+      "code_evidence": "Official 2021 NDIA crosswalk row uses Moreland code 25250; retained ABS 2025 LGA population table uses Merri-bek code 24700. This explicit alias is recorded and counted by the audit."
+    }
+  },
+  "method": "Match real LGAs by code and explicit reviewed aliases; exclude named nonspatial categories; use only unique district assignments; withhold incomplete, ambiguous or overlapping allocations. Full-LGA aggregation is a fixed geographic approximation and not a need-adjusted quarterly estimate."
+}

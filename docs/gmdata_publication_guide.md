@@ -1,5 +1,7 @@
 # gmdata.au Publication Guide
 
+> Current production note, 2026-07-14: the `gmdata.au` publication path has moved back to the Streamlit dashboard. Use `docs/gmdata-embed-guide.md` for current iframe parameters, responsive profiles and website handoff. The Tableau instructions below are retained as an archived fallback for Tableau Public experiments only.
+
 This guide covers the handoff from local Tableau Public authoring to publishing on `gmdata.au`.
 
 ## Publication Standard

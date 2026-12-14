@@ -1,0 +1,90 @@
+{
+  "checked_on": "2026-11-10",
+  "status": "future_not_integrated",
+  "scope": "Potential workforce context for a future extension. The current atlas visualises recorded NDIS activity; it does not visualise access or rights metrics or provide a complete picture of workforce capability.",
+  "sources": [
+    {
+      "name": "National Health Workforce Dataset (NHWDS)",
+      "url": "https://hwd.health.gov.au/resources/information/nhwds.html",
+      "cadence": "Annual, following profession-specific registration renewals",
+      "type": "observed_supply",
+      "useful_metrics": ["Employed practitioner headcount", "FTE", "Hours worked", "Profession and work setting"],
+      "geographies": ["LGA", "SA3", "SA4", "State or territory", "Remoteness / MMM"],
+      "latest_verified": "Public allied-health dashboard: 2024 data, updated 12 December 2025",
+      "main_limit": "Registered professions only; no NDIS-specific hours or available capacity. Excludes speech pathology, support coordination and SIL as distinct workforce cohorts.",
+      "primarysourceURLs": [
+        "https://hwd.health.gov.au/resources/information/nhwds.html",
+        "https://hwd.health.gov.au/resources/dashboards/nhwds-alld-factsheets.html",
+        "https://catalogue.data.infrastructure.gov.au/dataset/rdh-health-workforce-data-tool"
+      ],
+      "access_notes": "Public summary tables; registration required for customised geographic tables. Public API not verified.",
+      "reuse_notes": "Confirm dataset-specific reuse terms before republication; open-data licence not verified."
+    },
+    {
+      "name": "Jobs and Skills Australia Internet Vacancy Index (IVI)",
+      "url": "https://www.jobsandskills.gov.au/data/internet-vacancy-index",
+      "cadence": "Monthly; third Wednesday of the month",
+      "type": "recruitment",
+      "useful_metrics": ["New online job advertisements", "Recruitment-activity trends by occupation"],
+      "geographies": ["State / territory and remoteness: four-digit ANZSCO", "GCCSA / SA4 and IVI regions: customised two-digit occupation groups"],
+      "latest_verified": "September 2026, released 21 October 2026; next release 18 November 2026",
+      "main_limit": "Advertisements are not workers, FTE or available capacity. No NDIS-only flag; published regional occupation groups cannot isolate local speech-therapy recruitment.",
+      "primarysourceURLs": [
+        "https://www.jobsandskills.gov.au/data/internet-vacancy-index",
+        "https://www.jobsandskills.gov.au/data/internet-vacancy-index/methodology",
+        "https://www.jobsandskills.gov.au/copyright-and-disclaimer"
+      ],
+      "access_notes": "Public XLSX time series; metropolitan coding is at GCCSA rather than individual metropolitan SA4.",
+      "reuse_notes": "JSA website specifies CC BY 4.0 with exceptions and Commonwealth attribution."
+    },
+    {
+      "name": "Care Sector Demand Map workforce estimates",
+      "url": "https://www.health.gov.au/caresectordemandmap/about",
+      "cadence": "Annual; updates expected November or December for the latest completed financial year",
+      "type": "modelled_requirements",
+      "useful_metrics": ["Estimated NDIS FTE requirements by occupation group", "Forecast service demand"],
+      "geographies": ["SA3 for workforce forecasts"],
+      "latest_verified": "Official schedule expects 2025-26 data in late 2026; live map reference year not verified",
+      "main_limit": "Modelled from spending and labour-cost assumptions, not observed worker supply. It cannot independently validate workforce capacity.",
+      "primarysourceURLs": [
+        "https://www.health.gov.au/caresectordemandmap/about",
+        "https://www.health.gov.au/caresectordemandmap/frequently-asked-questions",
+        "https://www.health.gov.au/topics/aged-care/aged-care-research-and-reporting/care-sector-demand-map"
+      ],
+      "access_notes": "Individual search results exportable; no state/national bulk exports or public API verified.",
+      "reuse_notes": "Confirm dataset-specific reuse terms before republication; do not assume a CC licence."
+    },
+    {
+      "name": "ABS Jobs in Australia",
+      "url": "https://www.abs.gov.au/statistics/labour/jobs/jobs-australia/latest-release",
+      "cadence": "Annual, with a substantial reference-period lag",
+      "type": "secondary_context",
+      "useful_metrics": ["Filled job relationships", "Employed people", "Industry and employment-income context"],
+      "geographies": ["LGA", "SA2", "State or territory"],
+      "latest_verified": "2022-23, released 14 November 2025; next release 27 November 2026",
+      "main_limit": "Annual job relationships and residence geography are not current workplace FTE or fine-service NDIS capacity.",
+      "primarysourceURLs": [
+        "https://www.abs.gov.au/statistics/labour/jobs/jobs-australia/latest-release",
+        "https://www.abs.gov.au/methodologies/data-region-methodology/2011-25"
+      ],
+      "access_notes": "Public XLSX tables and ZIP download; detailed cross-tabulations may require TableBuilder.",
+      "reuse_notes": "Check the selected ABS table's reuse and attribution terms when acquiring it."
+    },
+    {
+      "name": "National Disability Services Workforce Census",
+      "url": "https://www.nds.org.au/insights/publications-and-reports/workforce-census-key-findings-report/",
+      "cadence": "Annual survey/report series",
+      "type": "secondary_context",
+      "useful_metrics": ["Turnover", "Employment arrangements", "Disability-sector workforce composition"],
+      "geographies": ["National", "State or territory"],
+      "latest_verified": "2025 report verified; no newer report confirmed",
+      "main_limit": "Voluntary, self-selected organisational sample. Cannot estimate total workforce size or service-area capacity.",
+      "primarysourceURLs": [
+        "https://www.nds.org.au/insights/publications-and-reports/workforce-census-key-findings-report/",
+        "https://www.aihw.gov.au/reports/australias-welfare/supporting-people-with-disability"
+      ],
+      "access_notes": "Published findings reports; underlying organisation-level data and public API not verified.",
+      "reuse_notes": "Confirm report/data reuse terms before reproducing figures."
+    }
+  ]
+}
